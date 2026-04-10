@@ -12,6 +12,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.BloodDonorsManagement">
         <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RequestBloodActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
