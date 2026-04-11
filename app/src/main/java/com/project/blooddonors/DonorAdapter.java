@@ -1,4 +1,4 @@
-package com.yourname.blooddonors; // KEEP YOUR PACKAGE NAME!
+package com.project.blooddonors; // KEEP YOUR PACKAGE NAME!
 
 import android.view.LayoutInflater;
 import android.view.View;

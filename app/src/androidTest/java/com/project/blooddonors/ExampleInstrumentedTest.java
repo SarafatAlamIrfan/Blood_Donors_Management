@@ -1,4 +1,4 @@
-package com.yourname.blooddonors;
+package com.project.blooddonors;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.yourname.blooddonors", appContext.getPackageName());
+        assertEquals("com.com.project.blooddonors", appContext.getPackageName());
     }
 }

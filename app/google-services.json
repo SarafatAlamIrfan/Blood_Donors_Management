@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "216097774257",
+    "firebase_url": "https://blood-donors-app-sarafat-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "blood-donors-app-sarafat",
+    "storage_bucket": "blood-donors-app-sarafat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216097774257:android:6e74c1407351bd500c6090",
+        "android_client_info": {
+          "package_name": "com.project.blooddonors"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCywfVyXCJhY8quUQt1e-T0XbJ1Rfr5UkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
