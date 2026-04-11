@@ -1,15 +1,16 @@
 plugins {
+    id("com.google.gms.google-services")
     alias(libs.plugins.android.application)
 }
 
 android {
-    namespace = "com.yourname.blooddonors"
+    namespace = "com.project.blooddonors"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.yourname.blooddonors"
+        applicationId = "com.project.blooddonors"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -41,4 +42,9 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+    implementation("com.google.firebase:firebase-database:20.3.1")
+    implementation("androidx.cardview:cardview:1.0.0")
+    implementation("com.google.firebase:firebase-messaging:23.4.1")
+    implementation("com.android.volley:volley:1.2.1")
 }

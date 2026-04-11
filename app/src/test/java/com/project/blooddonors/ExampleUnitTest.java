@@ -1,4 +1,4 @@
-package com.yourname.blooddonors;
+package com.project.blooddonors;
 
 import org.junit.Test;
 
