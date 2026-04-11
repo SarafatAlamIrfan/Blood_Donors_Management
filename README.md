@@ -48,9 +48,21 @@ To build and run this project locally, follow these steps:
 5.  **Run the App:**
     Sync the Gradle files and press **Run** (Shift + F10) to deploy to an emulator or physical device.
 
+    ## 📲 How to Install the App (Quick Setup)
+You can install the app directly on your Android phone right now!
+
+1. Go to the **[Releases](../../releases)** page on this repository.
+2. Download the latest `.apk` file to your Android device.
+3. Tap the downloaded file to open it.
+4. *Note:* If your phone blocks the installation, tap **Settings** and enable **"Install unknown apps"** for your browser.
+5. *Note:* If Google Play Protect shows a warning, tap **More details** -> **Install anyway** (this is standard for apps not downloaded from the Play Store).
+
 ## 📱 Screenshots
 *(Add screenshots of your app here to make your repository stand out! You can drag and drop images directly into GitHub's web editor.)*
 
 | Login Screen | Dashboard | Emergency Board |
 | :---: | :---: | :---: |
-| *(Image 1)* | ** | *(Image 3)* | 
+| <img width="377" height="838" alt="image" src="https://github.com/user-attachments/assets/a95ecadc-d078-449c-b925-b98cbd0b8d61" />
+ | <img width="378" height="840" alt="image" src="https://github.com/user-attachments/assets/c79c6d2f-60c3-4f3c-9033-8320803b886f" />
+ | <img width="378" height="836" alt="image" src="https://github.com/user-attachments/assets/58999d39-ff5e-47dc-ac42-a6cd0e93d497" />
+ | 
