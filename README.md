@@ -58,7 +58,6 @@ You can install the app directly on your Android phone right now!
 5. *Note:* If Google Play Protect shows a warning, tap **More details** -> **Install anyway** (this is standard for apps not downloaded from the Play Store).
 
 ## 📱 Screenshots
-*(Add screenshots of your app here to make your repository stand out! You can drag and drop images directly into GitHub's web editor.)*
 
 | Login Screen | Dashboard | Emergency Board |
 | :---: | :---: | :---: |
