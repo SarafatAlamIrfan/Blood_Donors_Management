@@ -41,7 +41,7 @@ To build and run this project locally, follow these steps:
     * Register an Android app with the package name `com.project.blooddonors`.
     * Download the `google-services.json` file and place it in the `app/` directory.
     * Enable **Realtime Database** (set rules to allow read/write for testing).
-4.  **Configure Push Notifications:**
+4.  **Configure Push Notifications: (Not Active Now)**
     * In the Firebase Console, go to Project Settings > Cloud Messaging.
     * Obtain your FCM Server Key (Legacy or V1 API key depending on your setup).
     * Place the key inside the `RequestBloodActivity.java` file where the `FCM_SERVER_KEY` variable is located.
