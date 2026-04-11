@@ -62,7 +62,4 @@ You can install the app directly on your Android phone right now!
 
 | Login Screen | Dashboard | Emergency Board |
 | :---: | :---: | :---: |
-| <img width="377" height="838" alt="image" src="https://github.com/user-attachments/assets/a95ecadc-d078-449c-b925-b98cbd0b8d61" />
- | <img width="378" height="840" alt="image" src="https://github.com/user-attachments/assets/c79c6d2f-60c3-4f3c-9033-8320803b886f" />
- | <img width="378" height="836" alt="image" src="https://github.com/user-attachments/assets/58999d39-ff5e-47dc-ac42-a6cd0e93d497" />
- | 
+| <img width="377" height="838" alt="image" src="https://github.com/user-attachments/assets/a95ecadc-d078-449c-b925-b98cbd0b8d61" /> | <img width="378" height="840" alt="image" src="https://github.com/user-attachments/assets/c79c6d2f-60c3-4f3c-9033-8320803b886f" /> | <img width="378" height="836" alt="image" src="https://github.com/user-attachments/assets/58999d39-ff5e-47dc-ac42-a6cd0e93d497" /> | 
